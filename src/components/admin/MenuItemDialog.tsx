@@ -33,7 +33,6 @@ import {
 import { Switch } from "@/components/ui/switch";
 import { Separator } from "@/components/ui/separator";
 import type { MenuItem } from "@/lib/types";
-import { toast } from "sonner";
 
 const formSchema = z.object({
   name: z.string().min(2, "Name is too short"),
@@ -56,8 +55,6 @@ export function MenuItemDialog({
   item,
   onSave,
 }: MenuItemFormProps) {
-  const [isGenerating, setIsGenerating] = useState(false);
-
   const form = useForm<z.infer<typeof formSchema>>({
     resolver: zodResolver(formSchema),
     defaultValues: {

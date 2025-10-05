@@ -4,7 +4,6 @@ import {
   SidebarProvider,
   Sidebar,
   SidebarInset,
-  SidebarHeader,
   SidebarTrigger,
 } from "@/components/ui/sidebar";
 import { AdminSidebar } from "@/components/admin/AdminSidebar";

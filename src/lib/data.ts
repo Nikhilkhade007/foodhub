@@ -115,7 +115,7 @@ export const categories: Category[] = [
 ];
 
 // Mock database object
-let db = {
+const db = {
   users,
   tables,
   menuItems,

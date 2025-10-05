@@ -5,8 +5,7 @@ import type { MenuItem } from "@/lib/types";
 import { MenuDisplay } from "@/components/menu/MenuDisplay";
 import { AlertTriangle } from "lucide-react";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
-import Link from "next/link";
-import { Button } from "@/components/ui/button";
+
 import { useEffect, useState } from "react";
 import React from "react";
 export default function TablePage({
@@ -51,8 +50,8 @@ export default function TablePage({
           </CardHeader>
           <CardContent>
             <p className="text-lg text-muted-foreground">
-              The table number '{tableId}' is not valid. Please scan a valid QR
-              code or ask staff for assistance.
+              The table number &apos;{tableId}&apos; is not valid. Please scan a
+              valid QR code or ask staff for assistance.
             </p>
           </CardContent>
         </Card>

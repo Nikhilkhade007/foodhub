@@ -2,7 +2,6 @@
 
 import { cn } from "@/lib/utils";
 import type { OrderStatus } from "@/lib/types";
-import { Badge } from "@/components/ui/badge";
 
 interface OrderStatusBadgeProps {
   status: OrderStatus;

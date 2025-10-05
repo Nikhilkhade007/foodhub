@@ -22,7 +22,7 @@ import Link from "next/link";
 import { format } from "date-fns";
 import { OrderStatusBadge } from "@/components/order/OrderStatusBadge";
 import { getOrdersByTableId } from "@/lib/data";
-import React, { useState, useEffect, use } from "react";
+import React, { useState, useEffect } from "react";
 
 export default function AllOrdersPage({
   params,
